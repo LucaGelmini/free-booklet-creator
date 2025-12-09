@@ -1,0 +1,15 @@
+# Test files
+*.pdf
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IA stuff
+.claude/
